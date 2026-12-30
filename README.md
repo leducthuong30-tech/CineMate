@@ -17,3 +17,7 @@ Kiểm tra: http://localhost:4000/api/health
 - `main`: bản ổn định. `develop`: tích hợp.
 - Mỗi chức năng một nhánh `feature/PBxx-ten-chuc-nang`, tạo từ `develop`.
 - Gộp bằng pull request, cần một thành viên khác duyệt.
+
+## HTTPS
+
+Xem [deploy/HTTPS.md](deploy/HTTPS.md). Khi đã có chứng chỉ, frontend chạy tại https://localhost:5173.

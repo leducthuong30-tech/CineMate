@@ -1,0 +1,4 @@
+# Thay api.example.com bằng tên miền thật. Caddy tự xin và gia hạn chứng chỉ.
+api.example.com {
+	reverse_proxy 127.0.0.1:4000
+}

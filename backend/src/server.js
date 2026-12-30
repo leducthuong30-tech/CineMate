@@ -3,6 +3,7 @@ import cors from 'cors';
 import { Sequelize } from 'sequelize';
 
 const app = express();
+app.set('trust proxy', 'loopback');
 app.use(cors({ origin: process.env.CLIENT_URL }));
 app.use(express.json());
 
@@ -20,4 +21,4 @@ app.get('/api/health', async (req, res) => {
 });
 
 const port = process.env.PORT || 4000;
-app.listen(port, () => console.log(`API: http://localhost:${port}`));
+app.listen(port, process.env.HOST || undefined, () => console.log(`API: http://localhost:${port}`));
